@@ -1,0 +1,73 @@
+const emojiList = [
+  // 😀 Smileys & Emotion
+  { char: '😀', keywords: 'happy, smile, joy' },
+  { char: '😁', keywords: 'grin, smile' },
+  { char: '😂', keywords: 'laugh, tears, happy' },
+  { char: '🤣', keywords: 'rolling, laugh, funny' },
+  { char: '😃', keywords: 'smile, happy, cheerful' },
+  { char: '😄', keywords: 'laugh, joy' },
+  { char: '😅', keywords: 'sweat, smile, nervous' },
+  { char: '😊', keywords: 'blush, happy, shy' },
+  { char: '😇', keywords: 'angel, good, halo' },
+  { char: '😍', keywords: 'love, heart, eyes' },
+  { char: '😘', keywords: 'kiss, love, heart' },
+  { char: '😋', keywords: 'tasty, delicious, yummy' },
+  { char: '😜', keywords: 'winking, playful, fun' },
+  { char: '🤔', keywords: 'thinking, question, doubt' },
+  { char: '😴', keywords: 'sleep, tired, night' },
+  { char: '😭', keywords: 'cry, tears, sad' },
+  { char: '😠', keywords: 'angry, mad, upset' },
+  { char: '😳', keywords: 'shock, surprised' },
+  { char: '🥱', keywords: 'yawn, sleepy, tired' },
+  { char: '🥰', keywords: 'love, affection, cute' },
+  { char: '🥳', keywords: 'party, celebrate, birthday' },
+
+  // 🐾 Animals & Nature
+  { char: '🐶', keywords: 'dog, pet' },
+  { char: '🐱', keywords: 'cat, pet' },
+  { char: '🐭', keywords: 'mouse, rat' },
+  { char: '🐹', keywords: 'hamster, cute' },
+  { char: '🐰', keywords: 'rabbit, bunny' },
+  { char: '🦊', keywords: 'fox, clever' },
+  { char: '🐻', keywords: 'bear, teddy' },
+  { char: '🐼', keywords: 'panda, black and white' },
+  { char: '🐘', keywords: 'elephant, big, wild' },
+  { char: '🐒', keywords: 'monkey, fun, jungle' },
+  { char: '🐔', keywords: 'chicken, bird, farm' },
+  { char: '🐧', keywords: 'penguin, cold, ice' },
+  { char: '🐢', keywords: 'turtle, slow, shell' },
+  { char: '🐬', keywords: 'dolphin, sea, smart' },
+  { char: '🦋', keywords: 'butterfly, insect, fly' },
+
+  // 🍕 Food & Drink
+  { char: '🍕', keywords: 'pizza, food, Italian' },
+  { char: '🍔', keywords: 'burger, food, fast' },
+  { char: '🍟', keywords: 'fries, food, snack' },
+  { char: '🌮', keywords: 'taco, Mexican, food' },
+  { char: '🍩', keywords: 'donut, sweet, dessert' },
+  { char: '🍪', keywords: 'cookie, biscuit, snack' },
+  { char: '🍓', keywords: 'strawberry, fruit, red' },
+  { char: '🍉', keywords: 'watermelon, fruit, summer' },
+  { char: '🍌', keywords: 'banana, fruit, yellow' },
+  { char: '🍎', keywords: 'apple, red, fruit' },
+  { char: '🍇', keywords: 'grapes, fruit, purple' },
+  { char: '🥤', keywords: 'drink, soda, beverage' },
+
+  // 🎉 Activities & Celebrations
+  { char: '🎉', keywords: 'party, celebrate, confetti' },
+  { char: '🎂', keywords: 'cake, birthday, celebration' },
+  { char: '🎁', keywords: 'gift, present, surprise' },
+  { char: '🎄', keywords: 'christmas, tree, xmas' },
+  { char: '🪔', keywords: 'diwali, lamp, light' },
+  { char: '🎆', keywords: 'fireworks, night, festival' },
+
+  // ❤️ Symbols
+  { char: '❤️', keywords: 'heart, love, red' },
+  { char: '💔', keywords: 'broken heart, sad, love' },
+  { char: '💖', keywords: 'sparkle heart, love, emotion' },
+  { char: '💯', keywords: '100, perfect, score' },
+  { char: '✔️', keywords: 'tick, correct, check' },
+  { char: '❌', keywords: 'wrong, cross, no' },
+];
+
+export default emojiList;
